@@ -1,0 +1,5 @@
+ssid_list.c
+build
+.vscode
+sdkconfig
+sdkconfig.old

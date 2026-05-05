@@ -1,0 +1,9 @@
+#include "ssid_list.h"
+
+const char *ssid_list[] = {
+    "ABC",
+    "Wi-Fi1",
+    "FakeAP",
+};
+
+const int ssid_list_size = sizeof(ssid_list) / sizeof(ssid_list[0]);
